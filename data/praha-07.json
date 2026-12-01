@@ -5231,9 +5231,9 @@
     "responsible_email": null,
     "responsible_phone": null,
     "severity": "GREEN",
-    "sha1": "9f6d701479b80853708a85357a7385430bbace40",
+    "sha1": "0ec191c49a7602978c796a96c5cd4f48910ddea1",
     "start": "2026-09-28T00:00:00",
-    "state": "ACTIVE",
+    "state": "DONE",
     "street": "Dukelských hrdinů",
     "subject": "CONSTRUCTION"
   },

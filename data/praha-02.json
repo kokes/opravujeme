@@ -3617,9 +3617,9 @@
     "responsible_email": null,
     "responsible_phone": null,
     "severity": "GREEN",
-    "sha1": "8f3cc6ed13fa37307038d8fdea1cfab9a89c2a1c",
+    "sha1": "15ad9ab30796ac13d4d3bd4c1c9e32227df963eb",
     "start": "2026-10-12T00:00:00",
-    "state": "ACTIVE",
+    "state": "DONE",
     "street": "Tylovo náměstí",
     "subject": "CONSTRUCTION"
   },

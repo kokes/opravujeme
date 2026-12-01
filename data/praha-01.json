@@ -7544,9 +7544,9 @@
     "responsible_email": null,
     "responsible_phone": null,
     "severity": "GREEN",
-    "sha1": "3db6262d2609317d58af762a2e98b3ca24f16dd1",
+    "sha1": "df7a0ce0ce445fa57fa95de82ba67e264a1395ef",
     "start": "2026-07-20T00:00:00",
-    "state": "ACTIVE",
+    "state": "DONE",
     "street": "Karlův most",
     "subject": "CONSTRUCTION"
   },

@@ -3731,9 +3731,9 @@
     "responsible_email": null,
     "responsible_phone": null,
     "severity": "GREEN",
-    "sha1": "f7c2fd9bf0b263137b335448337c3a15b8e6770a",
+    "sha1": "8d4f7a1c57c07557ada9b93d7d660b95dee90f3f",
     "start": "2026-03-02T00:00:00",
-    "state": "ACTIVE",
+    "state": "DONE",
     "street": "Na Kocínce",
     "subject": "CONSTRUCTION"
   },

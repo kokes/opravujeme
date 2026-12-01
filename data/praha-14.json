@@ -2908,9 +2908,9 @@
     "responsible_email": null,
     "responsible_phone": null,
     "severity": "GREEN",
-    "sha1": "402cc30f7c94cb9b7135cc74ffa277b662ab03a8",
+    "sha1": "5a4bc0f25dadc489c4a507722168d3c5ef7bf029",
     "start": "2026-10-01T00:00:00",
-    "state": "ACTIVE",
+    "state": "DONE",
     "street": "Vaňkova, Čertouská",
     "subject": "CONSTRUCTION"
   },
@@ -3046,9 +3046,9 @@
     "responsible_email": null,
     "responsible_phone": null,
     "severity": "GREEN",
-    "sha1": "12682a072c69d09b954ee3c18da569225c4c5cb7",
+    "sha1": "5c0505f04cc9b3e72012a0bcf39ebe48cb2c9c4a",
     "start": "2026-11-09T00:00:00",
-    "state": "ACTIVE",
+    "state": "DONE",
     "street": "",
     "subject": "CONSTRUCTION"
   },

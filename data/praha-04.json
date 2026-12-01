@@ -6421,9 +6421,9 @@
     "responsible_email": null,
     "responsible_phone": null,
     "severity": "GREEN",
-    "sha1": "dcf4d75352be6a79ffb51abfbd42d798b953e084",
+    "sha1": "e1ffe741f9bf4694478c44fbc7a7c47fcaf7650f",
     "start": "2026-10-12T00:00:00",
-    "state": "ACTIVE",
+    "state": "DONE",
     "street": "Pod Klaudiánkou",
     "subject": "CONSTRUCTION"
   },
