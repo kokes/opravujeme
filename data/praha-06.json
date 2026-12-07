@@ -4841,9 +4841,9 @@
     "responsible_email": null,
     "responsible_phone": null,
     "severity": "GREEN",
-    "sha1": "9ce5f3131c24acb0868e5cec59fe1537195667f3",
+    "sha1": "b7c75df6ccd56cd196b7ce928e03c3e120fe02a8",
     "start": "2026-11-16T00:00:00",
-    "state": "ACTIVE",
+    "state": "DONE",
     "street": "U Kolejí, U Stanice",
     "subject": "CONSTRUCTION"
   }
