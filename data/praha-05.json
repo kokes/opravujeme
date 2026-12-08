@@ -5368,9 +5368,9 @@
     "responsible_email": null,
     "responsible_phone": "236 004 325",
     "severity": "YELLOW",
-    "sha1": "40c680cce0d2e89fffd6e534e6d179e9bf093ead",
+    "sha1": "a0f4c4e92c3cbb57ba810a4737a5bb2c7581bc0a",
     "start": "2026-12-07T22:00:00",
-    "state": "FUTURE",
+    "state": "DONE",
     "street": "Nádražní",
     "subject": "CONSTRUCTION"
   }
