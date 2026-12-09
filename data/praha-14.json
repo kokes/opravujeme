@@ -2954,9 +2954,9 @@
     "responsible_email": null,
     "responsible_phone": null,
     "severity": "YELLOW",
-    "sha1": "0e94c800db13d56a24e86871d334e97dd6eb53bd",
+    "sha1": "6ee0ecd5200b9671a3553885ef426bb67d1a5356",
     "start": "2026-11-07T00:00:00",
-    "state": "ACTIVE",
+    "state": "DONE",
     "street": "Chlumecká",
     "subject": "CONSTRUCTION"
   },
