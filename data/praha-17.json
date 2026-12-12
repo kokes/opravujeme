@@ -550,9 +550,9 @@
     "responsible_email": null,
     "responsible_phone": null,
     "severity": "GREEN",
-    "sha1": "1f685432ae34dfa04465928b0abfe5607538c9cd",
+    "sha1": "d447e84a2b006c5ed48235da294f7835f57de945",
     "start": "2026-11-23T00:00:00",
-    "state": "ACTIVE",
+    "state": "DONE",
     "street": "Makovského",
     "subject": "CONSTRUCTION"
   }

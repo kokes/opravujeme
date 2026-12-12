@@ -7498,9 +7498,9 @@
     "responsible_email": null,
     "responsible_phone": null,
     "severity": "YELLOW",
-    "sha1": "8c90262b7608243986beff457ee467bdf8ee22cd",
+    "sha1": "c48cdef5a7b0b803fc74738444a20d827d743b7a",
     "start": "2026-08-03T00:00:00",
-    "state": "ACTIVE",
+    "state": "DONE",
     "street": "Legerova, Wilsonova",
     "subject": "CONSTRUCTION"
   },

@@ -5184,9 +5184,9 @@
     "responsible_email": null,
     "responsible_phone": null,
     "severity": "GREEN",
-    "sha1": "d339acde278c591b1fdd6144558ddd3310af6c05",
+    "sha1": "eb29cd28b8bd0632b12d629fabbdadb8ddca821f",
     "start": "2026-10-26T00:00:00",
-    "state": "ACTIVE",
+    "state": "DONE",
     "street": "Řevnická",
     "subject": "CONSTRUCTION"
   },
