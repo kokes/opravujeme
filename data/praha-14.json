@@ -2309,9 +2309,9 @@
     "responsible_email": null,
     "responsible_phone": null,
     "severity": "GREEN",
-    "sha1": "ed83424fcb337fa1da0c04e75f2c5a3c4ee8191d",
+    "sha1": "3d808ee449eae331ac0f7c98428cd93743bb2415",
     "start": "2026-07-01T00:00:00",
-    "state": "ACTIVE",
+    "state": "DONE",
     "street": "Ocelkova",
     "subject": "CONSTRUCTION"
   },
