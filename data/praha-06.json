@@ -4196,9 +4196,9 @@
     "responsible_email": null,
     "responsible_phone": null,
     "severity": "GREEN",
-    "sha1": "fbe9db8ccb38d9381ac5a91f3cae5f2e7828781d",
+    "sha1": "71bb26eef62f879887f71940aed298a8620697ba",
     "start": "2026-10-12T00:00:00",
-    "state": "ACTIVE",
+    "state": "DONE",
     "street": "Pod Marjánkou, Slavníkova",
     "subject": "CONSTRUCTION"
   },
