@@ -6110,9 +6110,9 @@
     "responsible_email": null,
     "responsible_phone": null,
     "severity": "YELLOW",
-    "sha1": "dd1a0f772f620d2bd04fe11b30035a14d03cdbe1",
+    "sha1": "06f5b74ae952f00e7503eb57b9e725cfad96561f",
     "start": "2026-11-16T00:00:00",
-    "state": "ACTIVE",
+    "state": "DONE",
     "street": "Trojská",
     "subject": "CONSTRUCTION"
   },

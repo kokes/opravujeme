@@ -4619,7 +4619,7 @@
   },
   {
     "approved": true,
-    "approvedat": "2026-10-20T15:30:09.521388",
+    "approvedat": "2026-12-15T13:50:24.819643",
     "approvedby": 34,
     "city_part": [
       "6"
@@ -4633,7 +4633,7 @@
     "description": "<p>Rekonstrukce komunikace Do Horoměřic v úseku od okružní křižovatky k hranicím Prahy.</p><p>V rámci rekonstrukce dojde k rozšíření silniční koruny tak, aby vozovka odpovídala návrhovým kritériím S 7,5 tj. jízdní pruh 3,25 m včetně vodícího proužku s 0,75 m širokou nezpevněnou krajnicí. Dojde k celkovému odstranění stávajících konstrukčních vrstev, sanaci podloží a následnému zhotovení nové konstrukce vozovky. Stavební práce budou koordinovány s KSÚS Středočeského kraje. Délka realizovaného úseku je cca 650 m.</p>",
     "detours": "<p>Objízdné trasy budou vedeny okolními ulicemi.</p>",
     "dt_format": "DAY",
-    "end": "2026-12-15T23:59:00",
+    "end": "2026-12-18T23:59:00",
     "geo_json": "{\r\n  \"type\": \"FeatureCollection\",\r\n  \"features\": [\r\n    {\r\n      \"type\": \"Feature\",\r\n      \"properties\": {},\r\n      \"geometry\": {\r\n        \"type\": \"LineString\",\r\n        \"coordinates\": [\r\n          [\r\n            14.3110936,\r\n            50.1146351\r\n          ],\r\n          [\r\n            14.3112949,\r\n            50.1148359\r\n          ],\r\n          [\r\n            14.3115186,\r\n            50.1151084\r\n          ],\r\n          [\r\n            14.311787,\r\n            50.1153809\r\n          ],\r\n          [\r\n            14.3121784,\r\n            50.1156462\r\n          ],\r\n          [\r\n            14.3125139,\r\n            50.1158542\r\n          ],\r\n          [\r\n            14.3131066,\r\n            50.1161626\r\n          ],\r\n          [\r\n            14.3137329,\r\n            50.1164996\r\n          ],\r\n          [\r\n            14.3143704,\r\n            50.1169012\r\n          ],\r\n          [\r\n            14.3149631,\r\n            50.1172956\r\n          ],\r\n          [\r\n            14.3154775,\r\n            50.1176613\r\n          ],\r\n          [\r\n            14.3158913,\r\n            50.1179482\r\n          ],\r\n          [\r\n            14.3163051,\r\n            50.118192\r\n          ],\r\n          [\r\n            14.3167525,\r\n            50.1184143\r\n          ],\r\n          [\r\n            14.3171998,\r\n            50.1186151\r\n          ],\r\n          [\r\n            14.3176024,\r\n            50.1187944\r\n          ]\r\n        ]\r\n      }\r\n    }\r\n  ]\r\n}",
     "hidden": false,
     "id": 2678,
@@ -4648,7 +4648,7 @@
     "max_lon": null,
     "min_lat": null,
     "min_lon": null,
-    "modified": "2026-10-20T15:30:09.521344",
+    "modified": "2026-12-15T13:50:24.819615",
     "modifiedby": "eva.vesela@tsk-praha.cz",
     "name": "Rekonstrukce komunikace Do Horoměřic",
     "priority": false,
@@ -4657,7 +4657,7 @@
     "responsible_email": null,
     "responsible_phone": null,
     "severity": "GREEN",
-    "sha1": "1cc36097082cd627e894fdbdbc0211836ff28070",
+    "sha1": "e9740010ea0aaec426ee87324b3f1f02e62905b8",
     "start": "2026-11-01T00:00:00",
     "state": "ACTIVE",
     "street": "Do Horoměřic",
