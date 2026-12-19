@@ -4657,9 +4657,9 @@
     "responsible_email": null,
     "responsible_phone": null,
     "severity": "GREEN",
-    "sha1": "e9740010ea0aaec426ee87324b3f1f02e62905b8",
+    "sha1": "4bf984cfe613082c9052e8a919d9744d6c13918b",
     "start": "2026-11-01T00:00:00",
-    "state": "ACTIVE",
+    "state": "DONE",
     "street": "Do Horoměřic",
     "subject": "CONSTRUCTION"
   },

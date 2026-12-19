@@ -2862,9 +2862,9 @@
     "responsible_email": null,
     "responsible_phone": null,
     "severity": "GREEN",
-    "sha1": "82dfb566bd3330f1364342c280e8ddcf53a9f990",
+    "sha1": "01bd44f127d68aa6b90b9976cc30586a39812e21",
     "start": "2026-09-25T00:00:00",
-    "state": "ACTIVE",
+    "state": "DONE",
     "street": "Do Svépravic",
     "subject": "CONSTRUCTION"
   },
